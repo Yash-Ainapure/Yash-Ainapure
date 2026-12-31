@@ -1,9 +1,11 @@
 # 💫 About Me:
 
-Ohio!!            
-I am Yash Ainapure from Kolhapur,Maharashtra,           
-currently studying in last year in Dr.D.Y.Patil College of Engineering and Technology              
-I am interested specially into Web and Android Development.           
+# Ohio!! 👋
+I am Yash Ainapure from Kolhapur, Maharashtra.
+Full Stack Developer at Calyx Solutions, building production web & mobile products for UK fintech clients.
+I revamped a legacy .NET Framework 4.8 + jQuery platform to React, TypeScript & .NET 10 (data migration included) and built calyxlearning.com end to end.
+Linux enthusiast 🐧 | I ship fast with AI-assisted, agentic development — Cursor, Factory, Antigravity, Devin & more.
+Interested specially in Web, Mobile and AI-powered development.
 Byee, will see you later.
 
 ## 🌐 Socials:
